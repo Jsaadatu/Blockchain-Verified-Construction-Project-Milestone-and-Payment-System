@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "stacks-clarity": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "stacks-clarity-mcp"
+      ]
+    }
+  }
+}
+
