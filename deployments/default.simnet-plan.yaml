@@ -69,6 +69,11 @@ plan:
             path: contracts/milestone-tracker.clar
             clarity-version: 3
         - emulated-contract-publish:
+            contract-name: payment-escrow
+            emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
+            path: contracts/payment-escrow.clar
+            clarity-version: 3
+        - emulated-contract-publish:
             contract-name: project-registry
             emulated-sender: ST1PQHQKV0RJXZFY1DGX8MNSNYVE3VGZJSRTPGZGM
             path: contracts/project-registry.clar

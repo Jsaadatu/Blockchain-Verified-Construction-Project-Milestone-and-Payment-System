@@ -8,6 +8,11 @@ requirements = []
 [contracts.milestone-tracker]
 path = 'contracts/milestone-tracker.clar'
 clarity_version = 3
+epoch = '3.2'
+
+[contracts.payment-escrow]
+path = 'contracts/payment-escrow.clar'
+clarity_version = 3
 epoch = 'latest'
 
 [contracts.project-registry]
